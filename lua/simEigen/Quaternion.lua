@@ -296,7 +296,7 @@ function Quaternion:__pairs()
 end
 
 function Quaternion:__tocbor(sref, stref)
-    local cbor = require 'simCBOR'
+    local cbor = require 'sim.cbor'
     local cbor_c = require 'org.conman.cbor_c'
     return cbor_c.encode(0xC0, cbor.Tags.Sim.Quaternion)
         .. cbor.encode(self:data())

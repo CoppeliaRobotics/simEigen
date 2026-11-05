@@ -177,7 +177,7 @@ function Pose:__pairs()
 end
 
 function Pose:__tocbor(sref, stref)
-    local cbor = require 'simCBOR'
+    local cbor = require 'sim.cbor'
     local cbor_c = require 'org.conman.cbor_c'
     return cbor_c.encode(0xC0, cbor.Tags.Sim.Pose)
         .. cbor.encode(self:data())
