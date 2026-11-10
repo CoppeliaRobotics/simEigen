@@ -1204,10 +1204,11 @@ end
 function Matrix:__tocbor(sref, stref)
     local cbor = require 'sim.cbor'
     local cbor_c = require 'org.conman.cbor_c'
+    local array = require 'array'
     return cbor_c.encode(0xC0, cbor.Tags.Array.Nd) -- RFC8746 multi-dimensional array tag
         .. cbor.TYPE.ARRAY(2)
             .. cbor.encode{self:rows(), self:cols()}
-            .. cbor.encode(self:data())
+            .. cbor.encode(array(self:data()))
 end
 
 function Matrix:__todisplay(opts)
