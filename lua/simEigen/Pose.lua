@@ -152,7 +152,7 @@ function Pose:__ispose()
 end
 
 function Pose:__len()
-    return 4
+    return 7
 end
 
 function Pose:__mul(m)
