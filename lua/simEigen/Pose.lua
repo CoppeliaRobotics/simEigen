@@ -34,8 +34,8 @@ function Pose:data()
     return table.add(self.t:data(), self.q:data())
 end
 
--- @fun {lua_only=true} Pose:fromtransform (class method) convert 4x4 transform matrix to new pose
--- @arg table m a 4x4 transform matrix (Matrix)
+-- @fun {lua_only=true} Pose:fromtransform (class method) convert 4×4 transform matrix to new pose
+-- @arg table m a 4×4 transform matrix (Matrix)
 -- @ret table p a new pose with result (Pose)
 function Pose:fromtransform(m)
     assert(self == Pose, 'class method')
@@ -117,8 +117,8 @@ function Pose:topose(v)
     error 'invalid data'
 end
 
--- @fun {lua_only=true} Pose:totransform convert pose to 4x4 transform matrix
--- @ret table m a new 4x4 transform matrix (Matrix)
+-- @fun {lua_only=true} Pose:totransform convert pose to 4×4 transform matrix
+-- @ret table m a new 4×4 transform matrix (Matrix)
 function Pose:totransform()
     return self.q:torotation():horzcat(self.t):vertcat(Matrix(1, 4, {0, 0, 0, 1}))
 end

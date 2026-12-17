@@ -19,9 +19,9 @@ function Vector:new(v, fv)
     end
 end
 
--- @fun {lua_only=true} Vector:isvector (class method) check wether the argument is a Nx1 Matrix (i.e. a Vector)
+-- @fun {lua_only=true} Vector:isvector (class method) check wether the argument is a N×1 Matrix (i.e. a Vector)
 -- @arg any m
--- @ret bool true if the argument is an instance of Matrix of size Nx1
+-- @ret bool true if the argument is an instance of Matrix of size N×1
 function Vector:isvector(...)
     assert(self == Vector, 'class method')
     return Matrix:isvector(...)

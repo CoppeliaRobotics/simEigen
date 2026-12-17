@@ -453,7 +453,7 @@ function Matrix:intdiv(m)
     return self:op(simEigen.op.intdiv, m, false)
 end
 
--- @fun {lua_only=true} Matrix:inversetransform compute the inverse of a 4x4 transform matrix, returns a new matrix
+-- @fun {lua_only=true} Matrix:inversetransform compute the inverse of a 4×4 transform matrix, returns a new matrix
 -- @ret table m a new matrix with result (Matrix)
 function Matrix:inversetransform()
     assert(self:ismatrix(4, 4), 'only works on 4x4 transform matrices')
@@ -524,9 +524,9 @@ function Matrix:isub(m)
     return self:op(simEigen.op.sub, m, true)
 end
 
--- @fun {lua_only=true} Matrix:isvector (class method) check wether the argument is a Nx1 Matrix
+-- @fun {lua_only=true} Matrix:isvector (class method) check wether the argument is a N×1 Matrix
 -- @arg any m
--- @ret bool true if the argument is an instance of Matrix of size Nx1
+-- @ret bool true if the argument is an instance of Matrix of size N×1
 function Matrix:isvector(m, elemCount)
     if rawequal(self, Matrix) then
         -- used as a class method:
@@ -996,7 +996,7 @@ function Matrix:trace()
     return simEigen.mtxTrace(self.__handle)
 end
 
--- @fun {lua_only=true} Matrix:transform transform a 3D vector using this 4x4 transform matrix, returns a new vector
+-- @fun {lua_only=true} Matrix:transform transform a 3D vector using this 4×4 transform matrix, returns a new vector
 -- @arg table v a 3D vector (Matrix)
 -- @ret table m a new vector with result (Matrix)
 function Matrix:transform(v)

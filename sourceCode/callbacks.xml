@@ -639,7 +639,7 @@
         </return>
     </command>
     <command name="quatToRotation" skip-documentation="true">
-        <description>Return a new 3x3 matrix corresponding to the rotation matrix of the given quaternion.</description>
+        <description>Return a new 3×3 matrix corresponding to the rotation matrix of the given quaternion.</description>
         <params>
             <param name="handle" type="string"></param>
         </params>
