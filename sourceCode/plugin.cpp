@@ -777,7 +777,6 @@ public:
     void quatGetData(quatGetData_in *in, quatGetData_out *out)
     {
         auto q = quatHandles.get(in->handle);
-        out->data.resize(4);
         out->data[3] = q->w();
         out->data[0] = q->x();
         out->data[1] = q->y();

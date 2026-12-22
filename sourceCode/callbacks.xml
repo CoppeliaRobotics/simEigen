@@ -99,7 +99,7 @@
             <param name="j" type="int"></param>
         </params>
         <return>
-            <param name="data" type="table" item-type="double"></param>
+            <param name="data" type="double[]"></param>
         </return>
     </command>
     <command name="mtxGetData" skip-documentation="true">
@@ -109,7 +109,7 @@
             <param name="dataOrder" type="int" default="0"></param>
         </params>
         <return>
-            <param name="data" type="table" item-type="double"></param>
+            <param name="data" type="double[]"></param>
         </return>
     </command>
     <command name="mtxGetItem" skip-documentation="true">
@@ -130,7 +130,7 @@
             <param name="i" type="int"></param>
         </params>
         <return>
-            <param name="data" type="table" item-type="double"></param>
+            <param name="data" type="double[]"></param>
         </return>
     </command>
     <command name="mtxGetSize" skip-documentation="true">
@@ -146,7 +146,7 @@
     <command name="mtxHorzCat" skip-documentation="true">
         <description>Concatenate matrices, returning a new matrix.</description>
         <params>
-            <param name="handles" type="table" item-type="string"></param>
+            <param name="handles" type="string[]"></param>
         </params>
         <return>
             <param name="handle" type="string"></param>
@@ -224,7 +224,7 @@
         <params>
             <param name="rows" type="int"></param>
             <param name="cols" type="int"></param>
-            <param name="initialData" type="table" item-type="double"></param>
+            <param name="initialData" type="double[]"></param>
             <param name="initialDataOrder" type="int" default="0"></param>
         </params>
         <return>
@@ -361,7 +361,7 @@
         <params>
             <param name="handle" type="string"></param>
             <param name="j" type="int"></param>
-            <param name="data" type="table" item-type="double"></param>
+            <param name="data" type="double[]"></param>
         </params>
         <return>
         </return>
@@ -370,7 +370,7 @@
         <description>Set data of this matrix, in the specified order, either row-major (default) or column-major.</description>
         <params>
             <param name="handle" type="string"></param>
-            <param name="data" type="table" item-type="double"></param>
+            <param name="data" type="double[]"></param>
             <param name="dataOrder" type="int" default="0"></param>
         </params>
         <return>
@@ -392,7 +392,7 @@
         <params>
             <param name="handle" type="string"></param>
             <param name="i" type="int"></param>
-            <param name="data" type="table" item-type="double"></param>
+            <param name="data" type="double[]"></param>
         </params>
         <return>
         </return>
@@ -473,7 +473,7 @@
     <command name="mtxVertCat" skip-documentation="true">
         <description>Concatenate matrices, returning a new matrix.</description>
         <params>
-            <param name="handles" type="table" item-type="string"></param>
+            <param name="handles" type="string[]"></param>
         </params>
         <return>
             <param name="handle" type="string"></param>
@@ -549,7 +549,7 @@
             <param name="handle" type="string"></param>
         </params>
         <return>
-            <param name="data" type="table" item-type="double" size="4"></param>
+            <param name="data" type="double[4]"></param>
         </return>
     </command>
     <command name="quatInv" skip-documentation="true">
@@ -585,7 +585,7 @@
     <command name="quatNew" skip-documentation="true">
         <description>Create a new quaternion. If initialData is specified, fill the quaternion with specified data.</description>
         <params>
-            <param name="initialData" type="table" item-type="float" size="4" default="{0,0,0,1}"></param>
+            <param name="initialData" type="double[4]" default="{0,0,0,1}"></param>
         </params>
         <return>
             <param name="handle" type="string"></param>
@@ -603,7 +603,7 @@
         <description>Set data of this quaternion.</description>
         <params>
             <param name="handle" type="string"></param>
-            <param name="data" type="table" item-type="double" size="4"></param>
+            <param name="data" type="double[4]"></param>
         </params>
         <return>
         </return>
