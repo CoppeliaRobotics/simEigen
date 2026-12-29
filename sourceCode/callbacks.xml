@@ -172,7 +172,7 @@
         </return>
     </command>
     <command name="mtxLinSpaced" skip-documentation="true">
-        <description>Generates equally spaced values in the closed interval [low,high]. When size is set to 1, a vector of length 1 containing 'high' is returned..</description>
+        <description>Generates equally spaced values in the closed interval [low,high]. When count is set to 1, a vector of length 1 containing 'high' is returned..</description>
         <params>
             <param name="count" type="int"></param>
             <param name="low" type="double" default="1"></param>
