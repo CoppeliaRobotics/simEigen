@@ -649,13 +649,14 @@ function Matrix:mod(m)
     return self:op(simEigen.op.mod, m, false)
 end
 
--- @fun {lua_only=true} Matrix:mul compute element-wise multiplication with another matrix or scalar
+-- @fun {lua_only=true} Matrix:mul compute multiplication with another matrix or scalar
+-- @arg table m2 the other matrix (Matrix) or a scalar (float)
 -- @ret table m a new matrix with result (Matrix)
 function Matrix:mul(m)
     if type(m) == 'number' then
         return self:op(simEigen.op.times, m, false)
     end
-    m = Matrix:tomatrix(m)
+    m = Matrix:tomatrix(m, self:cols())
     local r = simEigen.mtxMul(self.__handle, m.__handle)
     r = Matrix(r)
     return r
