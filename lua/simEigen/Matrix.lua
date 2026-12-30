@@ -501,7 +501,7 @@ function Matrix:ismatrix(m, rowCount, colCount)
 end
 
 -- @fun {lua_only=true} Matrix:isorthogonal check wether the matrix is orthogonal
--- @arg {type='double',default='1e-6'} tol tolerance
+-- @arg {type='double',default=1e-6} tol tolerance
 -- @ret bool true if the matrix is orthogonal
 function Matrix:isorthogonal(tol)
     tol = tol or 1e-6
